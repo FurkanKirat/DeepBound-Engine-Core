@@ -7,6 +7,7 @@ All core systems — **ECS, physics, messaging, and serialization** — are impl
 > ⚠️ **NOTE**
 > This repository is a **portfolio showcase** demonstrating engine architecture and performance engineering.
 > Visual assets and proprietary gameplay systems are intentionally excluded.
+> This repository is a snapshot of the engine's core architecture and is not actively synced with ongoing development. Deepbound is in continuous active development — see the [Steam Coming Soon page](https://store.steampowered.com/app/4508390/Deepbound) for the latest.
 
 ---
 
@@ -221,7 +222,7 @@ This project demonstrates building a **high-performance engine core from scratch
 
 💼 **[linkedin.com/furkankirat](https://www.linkedin.com/in/furkankirat/)**
 
----
+🎮 **[Deepbound on Steam](https://store.steampowered.com/app/4508390/Deepbound/)**
 
 ## 🔍 Recommended Reading Order
 
